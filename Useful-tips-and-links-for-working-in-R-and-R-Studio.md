@@ -1,4 +1,4 @@
-# A lot of useful information in working with R and R Studio and Git Hub  
+## A lot of useful information in working with R and R Studio and Git Hub  
 
 Cloning Repository: (project checkout)
 Fork into a personal repository:
