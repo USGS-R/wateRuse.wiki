@@ -20,6 +20,8 @@ For repository URL, paste your personal fork url from GIT HUB
 Project Directory Name seems to self populate
 Create project as subdirectory of:
 	Chose a spot to work
+
+![](https://cloud.githubusercontent.com/assets/18489683/15687646/d4eb029a-2743-11e6-9d40-dafdc68b4614.png)
  
 *While trying to set up a subdirectory on the gov-furnished Tablet working via SecurePulse, 
 I was unable to set this up to our server and instead had to work locally for Git to install properly.*
