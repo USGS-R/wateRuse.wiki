@@ -13,13 +13,18 @@ This website has helpful tips and instruction on installing packages and trainin
 
 
 Open R Studio
+
 Start a new project  File -> New Project
+
 Use Version Control (third option)
+
 Chose GIT
+
 For repository URL, paste your personal fork url from GIT HUB
+
 Project Directory Name seems to self populate
-Create project as subdirectory of:
-	Chose a spot to work
+
+Create project as subdirectory of: (Chose a spot to work)
 
 ![](https://cloud.githubusercontent.com/assets/18489683/15687646/d4eb029a-2743-11e6-9d40-dafdc68b4614.png)
  
