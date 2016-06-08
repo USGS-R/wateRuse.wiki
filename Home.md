@@ -99,4 +99,10 @@ Vignettes and Markdown (language for formatting documentation)
 Run tests on packages.  Ctrl-Shift-t runs tests
 Use pull request to test graphics visually
 
- 
+To reset your local files to the upstream do this in git shell: (a warning though- this will cause you to lose any changes you have made so you won't be able to commit them, you will instead lose them)
+
+``` 
+git reset --hard upstream/master  
+git push origin master --force 
+
+```
