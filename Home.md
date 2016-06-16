@@ -54,7 +54,7 @@ This is good!
 
 In shell type
 ```Git pull upstream master ```
-To get any new changes
+to get any new changes
  
 
 If your branch is ahead after you have pulled down changes from the master,  push branch to your GITHUB repository fork using the Green Push Up arrow in the Git Console.
