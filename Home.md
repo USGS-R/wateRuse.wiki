@@ -62,9 +62,14 @@ If your branch is ahead after you have pulled down changes from the master,  pus
 ![](https://cloud.githubusercontent.com/assets/18489683/16136129/02358874-33f6-11e6-8543-6cab7cb315c6.JPG)
 
 Helpful hints
+
 If you want to see your versions type
+
 ```Git branch –v```
-Look at ```git config -l``` Your remote origin should be your personal remote repository, your remote upstream should be the USGS-R repository. If either of them aren't there, use ```git remote add``` ... to add. or ```git remote remove``` ... then ```git remote add``` ... to straighten things out.
+
+Look at ```git config -l``` 
+
+Your remote origin should be your personal remote repository, your remote upstream should be the USGS-R repository. If either of them aren't there, use ```git remote add``` ... to add. or ```git remote remove``` ... then ```git remote add``` ... to straighten things out.
 
 
 Now go to the Files tab (lower right quadrant)
