@@ -68,7 +68,7 @@ If you want to see your versions type ```Git branch –v```
 Look at ```git config -l``` 
 Your remote origin should be your personal remote repository, your remote upstream should be the USGS-R repository. If either of them aren't there, use ```git remote add``` ... to add. or ```git remote remove``` ... then ```git remote add``` ... to straighten things out.
 
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Now go to the Files tab (lower right quadrant)
 
