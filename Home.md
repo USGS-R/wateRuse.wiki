@@ -102,6 +102,7 @@ readxl, shiny, shinydashboard, DT
 Try timeseries.R again—build and reload and CTRL-Run to run.  If you get an error message that it cannot find certain packages (ie –gather or ggplot, go into your package library and click the box next to tidyr (where –gather comes from) and/or ggplot2 to reload them into your console library.  Build and reload and rerun (CTRL-Run).
 
 Other good packages to install:
+
 gsplot, reshape, roxygen2, rmarkdown, scales, whisker, wateRuse, devtools, testthat, knitr, markdown, leaflet, maptools, rtools (though I couldn’t get this one to install, even though RTool software was loaded on my machine).
 If you followed Laura and Emily’s instructions above you have already loaded: "dplyr","dataRetrieval","ggplot2","tidyr","RColorBrewer","EGRET"
 And these USGS packages:  "gsIntroR","smwrBase","smwrGraphs"
