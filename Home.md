@@ -108,7 +108,8 @@ gsplot, reshape, roxygen2, rmarkdown, scales, whisker, wateRuse, devtools, testt
 
 If you followed Laura and Emily’s instructions above you have already loaded: "dplyr","dataRetrieval","ggplot2","tidyr","RColorBrewer","EGRET"
 
-And these USGS packages:  "gsIntroR","smwrBase","smwrGraphs"
+And these USGS packages: 
+"gsIntroR","smwrBase","smwrGraphs"
 
 
 When you are working on code, you need to build and reload and check.  You can fix errors using bug and debug functions in console.
