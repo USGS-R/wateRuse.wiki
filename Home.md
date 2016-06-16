@@ -131,11 +131,17 @@ When merge has occurred, you need to ```git pull upstream master``` back in R St
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Vignettes and Markdown (language for formatting documentation)
+
 ```Devtools:: build_vignettes``` *if someone has changed code and you want it updated in vignette
+
 Run tests on packages.  Ctrl-Shift-t runs tests
+
 Use pull request to test graphics visually
 
-To reset your local files to the upstream do this in git shell: (a warning though- this will cause you to lose any changes you have made so you won't be able to commit them, you will instead lose them)  "Be careful with it though!!!!!! Should always be a last resort."  -Laura D.
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+To reset your local files to the upstream do this in git shell: (an ominous warning though- this will cause you to lose any changes you have made so you won't be able to commit them, you will instead lose them)  
+"Be careful with it though!!!!!! Should always be a last resort."  -Laura D.
 
 ``` 
 git reset --hard upstream/master  
