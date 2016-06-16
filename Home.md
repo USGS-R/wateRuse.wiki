@@ -39,7 +39,7 @@ Go to Blue Gear Box and go to Shell
 
 Type ```git remote add upstream``` [link to main usgs WateRuse repository]
 
- https://cloud.githubusercontent.com/assets/18489683/16135480/e4797952-33f1-11e6-8c67-5baa6622b23d.JPG
+![](https://cloud.githubusercontent.com/assets/18489683/16135480/e4797952-33f1-11e6-8c67-5baa6622b23d.JPG) 
 
 (*when pasting in GitBash/Shell, ctrl copy and ctrl paste don’t work.  Instead when pasting, hover cursor over title bar in area next to MING…/wateRuse, right click, go to Edit and select paste.*)
 
