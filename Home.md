@@ -92,8 +92,8 @@ If you pull down changes when you go a ```git pull upstream master```, then you 
 
 ![](https://cloud.githubusercontent.com/assets/18489683/16136129/02358874-33f6-11e6-8543-6cab7cb315c6.JPG)
 
- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 In running the functions, you often need to install packages.  Here are good packages to install:
 
