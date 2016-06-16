@@ -68,24 +68,37 @@ If you want to see your versions type ```Git branch –v```
 Look at ```git config -l``` 
 Your remote origin should be your personal remote repository, your remote upstream should be the USGS-R repository. If either of them aren't there, use ```git remote add``` ... to add. or ```git remote remove``` ... then ```git remote add``` ... to straighten things out.
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Now go to the Files tab (lower right quadrant)
+
 Click on timeseries.R in the R folder of wateRuse.
+
 Hit Ctrl-Run to run through commands.  You may need to load wUseSample (in data folder) and function subset_wuse
+
 If you click on the data files, they load ie wUseSample, and you will see it pop up in your Global Environment tab (top right quadrant) under data.  Double clicking will open dataset in window top left quadrant.
+
 For the functions in R folder, click on them to open and then Ctrl-Run to run/load function.
+
 Also need to add subset_wuse in functions in global environment, select and Ctrl-Run.
+
 Go back to the timeseries.R function- hit build tab and do a build and reload and then re-run by Ctrl-Run to run the function.
 
 
 Important to note: Every time you open R Studio, open Shell in Git and type ```git pull upstream master``` to insure you are using the latest version and also it’s a good idea to update your packages pretty often.
-If you pull down changes when you go a ```git pull upstream master```, then you have to update your personal repository/fork on GitHub. To do this, hit pull button on Git tab and then push button.  You can check your fork on GitHub to make sure you are current.
 
- 
+If you pull down changes when you go a ```git pull upstream master```, then you have to update your personal repository/fork on GitHub. To do this, hit pull button on Git tab and then push button.  You can then check your fork on GitHub to make sure you are current.
+
+
+![](https://cloud.githubusercontent.com/assets/18489683/16136129/02358874-33f6-11e6-8543-6cab7cb315c6.JPG)
+
+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
 In running the functions, you often need to install packages.  Here are good packages to install:
+
 readxl, shiny, shinydashboard, DT
+
 Try timeseries.R again—build and reload and CTRL-Run to run.  If you get an error message that it cannot find certain packages (ie –gather or ggplot, go into your package library and click the box next to tidyr (where –gather comes from) and/or ggplot2 to reload them into your console library.  Build and reload and rerun (CTRL-Run).
 
 Other good packages to install:
