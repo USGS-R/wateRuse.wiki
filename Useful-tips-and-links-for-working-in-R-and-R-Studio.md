@@ -75,3 +75,7 @@ http://www.computerworld.com/article/2884322/app-development/learn-r-programming
 
 Maybe the pdf (you can register to get it):
 http://core0.staticworld.net/assets/2015/02/20/r4beginners_v3.pdf
+
+From Rob:
+A very short R tutorial
+
