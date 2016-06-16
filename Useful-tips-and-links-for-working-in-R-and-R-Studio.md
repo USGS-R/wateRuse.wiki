@@ -77,6 +77,7 @@ Maybe the pdf (you can register to get it):
 http://core0.staticworld.net/assets/2015/02/20/r4beginners_v3.pdf
 
 From Rob:
-A very short R tutorial
+
+A very short R tutorial:
 
 [Torfs and Brauer Short R Intro pdf](https://cran.r-project.org/doc/contrib/Torfs+Brauer-Short-R-Intro.pdf)
