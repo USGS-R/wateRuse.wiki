@@ -28,16 +28,20 @@ Create project as subdirectory of: (Chose a spot to work)
 
 ![](https://cloud.githubusercontent.com/assets/18489683/15687646/d4eb029a-2743-11e6-9d40-dafdc68b4614.png)
  
-*While trying to set up a subdirectory on the gov-furnished Tablet working via SecurePulse, 
-I was unable to set this up to our server and instead had to work locally for Git to install properly.*
+(*While trying to set up a subdirectory on the gov-furnished Tablet working via SecurePulse, 
+I was unable to set this up to our server and instead had to work locally for Git to install properly.*)
 
 Hit Create Project (this clones the repository/your personal fork)
 
 Go to Git Tab
+
 Go to Blue Gear Box and go to Shell
+
 Type ```git remote add upstream``` [link to main usgs WateRuse repository]
- 
-*when pasting in GitBash/Shell, ctrl copy and ctrl paste don’t work.  Instead when pasting, hover cursor over title bar in area next to MING…/wateRuse, right click, go to Edit and select paste.*
+
+ https://cloud.githubusercontent.com/assets/18489683/16135480/e4797952-33f1-11e6-8c67-5baa6622b23d.JPG
+
+(*when pasting in GitBash/Shell, ctrl copy and ctrl paste don’t work.  Instead when pasting, hover cursor over title bar in area next to MING…/wateRuse, right click, go to Edit and select paste.*)
 
 Then type ```git config –l```  to see if it worked:
 (note that is minus ell, lowercase L)
