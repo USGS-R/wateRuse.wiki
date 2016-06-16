@@ -141,6 +141,7 @@ Use pull request to test graphics visually
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 To reset your local files to the upstream do this in git shell: (an ominous warning though- this will cause you to lose any changes you have made so you won't be able to commit them, you will instead lose them)  
+
 "Be careful with it though!!!!!! Should always be a last resort."  -Laura D.
 
 ``` 
