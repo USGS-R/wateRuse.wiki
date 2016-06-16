@@ -109,17 +109,26 @@ gsplot, reshape, roxygen2, rmarkdown, scales, whisker, wateRuse, devtools, testt
 If you followed Laura and Emily’s instructions above you have already loaded: "dplyr","dataRetrieval","ggplot2","tidyr","RColorBrewer","EGRET"
 
 And these USGS packages: 
+
 "gsIntroR","smwrBase","smwrGraphs"
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 When you are working on code, you need to build and reload and check.  You can fix errors using bug and debug functions in console.
+
 Underscore (_) for function names and dots (.) for variable names
+
 To load your function shift+ctrl+ l (lowercase ell)
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 
 Once you have something you want to share with group/changes you have made/a new function or code you have created, go to git console, click commit, make some notes about what you did and hit commit.  Then push to GitHub, go to GitHub create a pull request and add some more information and do a pull request.  Run travis to check your code and wait for merge to be performed or suggestions on what needs fixing.  
+
+
 When merge has occurred, you need to ```git pull upstream master``` back in R Studio to resync your local versions.  Then push them to your fork on GitHub (green arrow in Git console).
 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Vignettes and Markdown (language for formatting documentation)
 ```Devtools:: build_vignettes``` *if someone has changed code and you want it updated in vignette
