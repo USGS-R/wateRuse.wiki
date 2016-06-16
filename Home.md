@@ -44,7 +44,10 @@ Type ```git remote add upstream``` [link to main usgs WateRuse repository]
 (*when pasting in GitBash/Shell, ctrl copy and ctrl paste don’t work.  Instead when pasting, hover cursor over title bar in area next to MING…/wateRuse, right click, go to Edit and select paste.*)
 
 Then type ```git config –l```  to see if it worked:
+
 (note that is minus ell, lowercase L)
+
+![](https://cloud.githubusercontent.com/assets/18489683/16135596/a7aefdfc-33f2-11e6-9df7-73369dd24338.JPG)
  
 
 This is good!  
