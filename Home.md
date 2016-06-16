@@ -59,7 +59,7 @@ to get any new changes
 
 If your branch is ahead after you have pulled down changes from the master,  push branch to your GITHUB repository fork using the Green Push Up arrow in the Git Console.
  
-
+![](https://cloud.githubusercontent.com/assets/18489683/16136129/02358874-33f6-11e6-8543-6cab7cb315c6.JPG)
 
 Helpful hints
 If you want to see your versions type
